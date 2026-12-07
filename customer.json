@@ -1,0 +1,43 @@
+{
+  "_index": "customer",
+  "_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+  "_score": 1,
+  "_source": {
+    "customer_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+    "full_name": "Шилов Эраст Адрианович",
+    "first_name": "Эраст",
+    "documents": [
+      {
+        "id": "85a969a8-8e24-46cf-92b6-04e8b1468599",
+        "object_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+        "doc_type": "passport",
+        "series": "0974",
+        "number": "395339",
+        "full_number": "0974395339",
+        "issued_at": "2015-01-29",
+        "issuer": "ОТДЕЛ УФМС",
+        "extra": {},
+        "created_at": "2026-07-28T10:27:50.091998+03:00"
+      },
+      {
+        "id": "1c83fe85-0a65-4c3e-b553-29a720ef779e",
+        "object_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+        "doc_type": "driver_license",
+        "series": "2104",
+        "number": "709521",
+        "full_number": "2104709521",
+        "issued_at": "2024-10-02",
+        "issuer": "ГИБДД",
+        "extra": {
+          "experience_start": "2011-06-21"
+        },
+        "created_at": "2026-07-28T10:27:50.091998+03:00"
+      }
+    ],
+    "middle_name": "Адрианович",
+    "last_name": "Шилов",
+    "birth_date": "1962-02-07",
+    "sex": "Male",
+    "person_type": "person"
+  }
+}

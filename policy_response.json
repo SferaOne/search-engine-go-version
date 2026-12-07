@@ -1,0 +1,282 @@
+{
+  "queryId": "550e8400-e29b-41d4-a716-446655440000",
+  "executionTimeMs": 4,
+  "results": {
+    "policy": {
+      "total": 1,
+      "page": 0,
+      "size": 0,
+      "items": [
+        {
+          "policy_id": "59015d83-2377-4add-8e79-6abdff0bb4f7",
+          "policy_number": "175-78-323508-26",
+          "product_name": "ОСАГО",
+          "data": {
+            "policy_id": "59015d83-2377-4add-8e79-6abdff0bb4f7",
+            "policy_number": "175-78-323508-26",
+            "insurance_type": "OSAGO",
+            "current_version": 1,
+            "product_id": "72072439-dd4d-41ec-941c-ae887c10827e",
+            "product_code": "OSAGO",
+            "product_name": "ОСАГО",
+            "status": "Действует",
+            "premium_amount": 49924.27,
+            "currency_id": "5d4e3f2a-1b0c-5d9e-8f7a-6b5c4d3e2f1a",
+            "currency_code": "RUB",
+            "issued_at": "2026-06-12T07:09:18+03:00",
+            "started_at": "2026-06-19T07:09:18+03:00",
+            "ended_at": "2030-01-11T07:09:18+03:00",
+            "insurer_id": "a1f26842-9aae-4cf5-99a2-9c883fe70f82",
+            "insurer_name": "Кудряшова Валерия Кирилловна",
+            "relations": {
+              "AGENT": [
+                {
+                  "id": "917bff11-9606-4fe8-8ccc-e400084cf2db",
+                  "agency_id": "f9f88bbe-55c0-4592-a302-ca9bcb214085",
+                  "full_name": "Беспалова Иванна Юрьевна",
+                  "department": "Швейцар",
+                  "agency_name": "Кулагин Лимитед"
+                }
+              ],
+              "OWNER": [
+                {
+                  "id": "da172550-a9a8-428c-8dd1-a51df079c857",
+                  "sex": "Male",
+                  "client_id": 9516129,
+                  "full_name": "Тарасов Мартын Бориславович",
+                  "last_name": "Тарасов",
+                  "birth_date": "1972-08-09",
+                  "first_name": "Мартын",
+                  "middle_name": "Бориславович",
+                  "person_type": "person"
+                }
+              ],
+              "DRIVER": [
+                {
+                  "id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+                  "sex": "Male",
+                  "client_id": 7178673,
+                  "full_name": "Шилов Эраст Адрианович",
+                  "last_name": "Шилов",
+                  "birth_date": "1962-02-07",
+                  "first_name": "Эраст",
+                  "middle_name": "Адрианович",
+                  "person_type": "person"
+                },
+                {
+                  "id": "e22cb9d6-7b8d-4169-83ab-9c900f1823dd",
+                  "sex": "Male",
+                  "client_id": 3712365,
+                  "full_name": "Матвеев Варлаам Тарасович",
+                  "last_name": "Матвеев",
+                  "birth_date": "1976-11-13",
+                  "first_name": "Варлаам",
+                  "middle_name": "Тарасович",
+                  "person_type": "person"
+                }
+              ],
+              "INSURER": [
+                {
+                  "id": "a1f26842-9aae-4cf5-99a2-9c883fe70f82",
+                  "sex": "Female",
+                  "client_id": 1297935,
+                  "full_name": "Кудряшова Валерия Кирилловна",
+                  "last_name": "Кудряшова",
+                  "birth_date": "1959-09-29",
+                  "first_name": "Валерия",
+                  "middle_name": "Кирилловна",
+                  "person_type": "person"
+                }
+              ],
+              "VEHICLE": [
+                {
+                  "id": "6b08f707-8209-4ad7-87c6-26f64649370a",
+                  "vin": "HFFPA1F5L8P6Y9H2J",
+                  "brand": "Volkswagen",
+                  "model": "Солнце",
+                  "address": null,
+                  "category": "B",
+                  "power_hp": 100.0,
+                  "year_make": 2023,
+                  "object_type": "vehicle",
+                  "license_plate": "К216КР07",
+                  "cadastral_number": null
+                }
+              ],
+              "DOCUMENT": [
+                {
+                  "id": "4ebd9538-23f4-4175-ab08-1dc0f717017c",
+                  "extra": {},
+                  "issuer": null,
+                  "number": "701687",
+                  "series": "87РМ",
+                  "doc_type": "sts",
+                  "issued_at": "2026-05-28",
+                  "object_id": "6b08f707-8209-4ad7-87c6-26f64649370a",
+                  "object_type": "INSURANCE_OBJECT"
+                }
+              ]
+            },
+            "payload": {
+              "meta": {
+                "source_system": "test-generator",
+                "calculation_id": "024b8edc-068a-4e35-b4c7-bff011fb50f5",
+                "payload_version": "1.0"
+              },
+              "risks": [],
+              "options": [],
+              "attributes": {
+                "offline": false,
+                "multiDrive": false,
+                "specialConditions": 51676386627
+              }
+            },
+            "document": {
+              "status": "Действует",
+              "payload": {
+                "meta": {
+                  "source_system": "test-generator",
+                  "calculation_id": "024b8edc-068a-4e35-b4c7-bff011fb50f5",
+                  "payload_version": "1.0"
+                },
+                "risks": [],
+                "options": [],
+                "attributes": {
+                  "offline": false,
+                  "multiDrive": false,
+                  "specialConditions": 51676386627
+                }
+              },
+              "product": {
+                "id": "72072439-dd4d-41ec-941c-ae887c10827e",
+                "code": "OSAGO",
+                "name": "ОСАГО",
+                "is_active": true,
+                "insurance_type": "OSAGO"
+              },
+              "currency": {
+                "id": "5d4e3f2a-1b0c-5d9e-8f7a-6b5c4d3e2f1a",
+                "code": "RUB",
+                "icon": "₽",
+                "name": "Российский рубль",
+                "iso_code": 643,
+                "short_name": "РУБ"
+              },
+              "ended_at": "2030-01-11T07:09:18+03:00",
+              "issued_at": "2026-06-12T07:09:18+03:00",
+              "policy_id": "59015d83-2377-4add-8e79-6abdff0bb4f7",
+              "relations": {
+                "AGENT": [
+                  {
+                    "id": "917bff11-9606-4fe8-8ccc-e400084cf2db",
+                    "agency_id": "f9f88bbe-55c0-4592-a302-ca9bcb214085",
+                    "full_name": "Беспалова Иванна Юрьевна",
+                    "department": "Швейцар",
+                    "agency_name": "Кулагин Лимитед"
+                  }
+                ],
+                "OWNER": [
+                  {
+                    "id": "da172550-a9a8-428c-8dd1-a51df079c857",
+                    "sex": "Male",
+                    "client_id": 9516129,
+                    "full_name": "Тарасов Мартын Бориславович",
+                    "last_name": "Тарасов",
+                    "birth_date": "1972-08-09",
+                    "first_name": "Мартын",
+                    "middle_name": "Бориславович",
+                    "person_type": "person"
+                  }
+                ],
+                "DRIVER": [
+                  {
+                    "id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+                    "sex": "Male",
+                    "client_id": 7178673,
+                    "full_name": "Шилов Эраст Адрианович",
+                    "last_name": "Шилов",
+                    "birth_date": "1962-02-07",
+                    "first_name": "Эраст",
+                    "middle_name": "Адрианович",
+                    "person_type": "person"
+                  },
+                  {
+                    "id": "e22cb9d6-7b8d-4169-83ab-9c900f1823dd",
+                    "sex": "Male",
+                    "client_id": 3712365,
+                    "full_name": "Матвеев Варлаам Тарасович",
+                    "last_name": "Матвеев",
+                    "birth_date": "1976-11-13",
+                    "first_name": "Варлаам",
+                    "middle_name": "Тарасович",
+                    "person_type": "person"
+                  }
+                ],
+                "INSURER": [
+                  {
+                    "id": "a1f26842-9aae-4cf5-99a2-9c883fe70f82",
+                    "sex": "Female",
+                    "client_id": 1297935,
+                    "full_name": "Кудряшова Валерия Кирилловна",
+                    "last_name": "Кудряшова",
+                    "birth_date": "1959-09-29",
+                    "first_name": "Валерия",
+                    "middle_name": "Кирилловна",
+                    "person_type": "person"
+                  }
+                ],
+                "VEHICLE": [
+                  {
+                    "id": "6b08f707-8209-4ad7-87c6-26f64649370a",
+                    "vin": "HFFPA1F5L8P6Y9H2J",
+                    "brand": "Volkswagen",
+                    "model": "Солнце",
+                    "address": null,
+                    "category": "B",
+                    "power_hp": 100.0,
+                    "year_make": 2023,
+                    "object_type": "vehicle",
+                    "license_plate": "К216КР07",
+                    "cadastral_number": null
+                  }
+                ],
+                "DOCUMENT": [
+                  {
+                    "id": "4ebd9538-23f4-4175-ab08-1dc0f717017c",
+                    "extra": {},
+                    "issuer": null,
+                    "number": "701687",
+                    "series": "87РМ",
+                    "doc_type": "sts",
+                    "issued_at": "2026-05-28",
+                    "object_id": "6b08f707-8209-4ad7-87c6-26f64649370a",
+                    "object_type": "INSURANCE_OBJECT"
+                  }
+                ]
+              },
+              "started_at": "2026-06-19T07:09:18+03:00",
+              "version_info": {
+                "version": 1,
+                "command_id": "2fc55103-2a60-41e5-ad28-314afc2e0526",
+                "created_at": "2026-07-28T10:29:10.800159+03:00",
+                "created_by": "generator",
+                "base_version": null
+              },
+              "policy_number": "175-78-323508-26",
+              "insurance_type": "OSAGO",
+              "premium_amount": 49924.27,
+              "current_version": 1
+            },
+            "updated_at": "2026-07-28T12:07:08.724185+03:00",
+            "version": 1
+          },
+          "issued_at": "2026-06-12T07:09:18+03:00",
+          "started_at": "2026-06-19T07:09:18+03:00",
+          "ended_at": "2030-01-11T07:09:18+03:00",
+          "insurer_id": "a1f26842-9aae-4cf5-99a2-9c883fe70f82",
+          "insurer_name": "Кудряшова Валерия Кирилловна"
+        }
+      ]
+    }
+  }
+}

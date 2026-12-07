@@ -1,0 +1,20 @@
+# Конфигурация search-engine.
+# Приоритет: переменная окружения → этот файл → встроенный дефолт.
+# Путь к файлу задаётся переменной CONFIG_PATH (по умолчанию ./config.yaml).
+
+# Адрес HTTP-сервера
+http_addr: ":8080"
+
+# URL Elasticsearch
+es_addr: "http://172.17.0.1:9200"
+
+# Адрес Redis (host:port)
+redis_addr: "172.19.0.1:6379"
+
+# Режим стратегий customer/document:
+#   local  — Elasticsearch
+#   remote — удалённый контур ПДН (remote_addr) с target=CUSTOMER/DOCUMENT
+search_mode: "local"
+
+# Базовый URL удалённого search-engine (используется при search_mode: remote)
+remote_addr: "http://172.17.0.1:5671"

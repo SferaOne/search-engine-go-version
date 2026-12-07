@@ -1,0 +1,205 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "description": "API поискового движка для страховых полисов. Поддерживает поиск по номеру полиса, VIN, ПД, профилю клиента и контактным данным.",
+        "title": "Search Engine API",
+        "termsOfService": "http://swagger.io/terms/",
+        "contact": {
+            "name": "Support Team",
+            "email": "support@example.com"
+        },
+        "license": {
+            "name": "Apache 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+        },
+        "version": "1.0"
+    },
+    "host": "localhost:8080",
+    "basePath": "/api/v1",
+    "paths": {
+        "/api/v1/search": {
+            "post": {
+                "description": "Выполняет поиск по множеству стратегий (номер полиса, VIN, ПД, профиль клиента, контактные данные)",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "search"
+                ],
+                "summary": "Поиск страховых полисов",
+                "parameters": [
+                    {
+                        "description": "Параметры поиска",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/domain.SearchRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/domain.SearchResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "invalid json",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "internal error",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "domain.Pagination": {
+            "type": "object",
+            "properties": {
+                "page": {
+                    "type": "integer",
+                    "minimum": 1
+                },
+                "size": {
+                    "type": "integer",
+                    "maximum": 100,
+                    "minimum": 1
+                }
+            }
+        },
+        "domain.ResultBlock": {
+            "type": "object",
+            "properties": {
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "type": "object"
+                    }
+                },
+                "page": {
+                    "type": "integer"
+                },
+                "size": {
+                    "type": "integer"
+                },
+                "total": {
+                    "type": "integer"
+                }
+            }
+        },
+        "domain.SearchKeys": {
+            "type": "object",
+            "properties": {
+                "clientProfileId": {
+                    "type": "string"
+                },
+                "dateFrom": {
+                    "type": "string"
+                },
+                "dateTo": {
+                    "type": "string"
+                },
+                "email": {
+                    "type": "string"
+                },
+                "firstName": {
+                    "type": "string"
+                },
+                "lastName": {
+                    "type": "string"
+                },
+                "passportNumber": {
+                    "type": "string"
+                },
+                "patronymic": {
+                    "type": "string"
+                },
+                "phone": {
+                    "type": "string"
+                },
+                "policyNumber": {
+                    "type": "string"
+                },
+                "productCode": {
+                    "type": "string"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "vin": {
+                    "type": "string"
+                }
+            }
+        },
+        "domain.SearchRequest": {
+            "type": "object",
+            "required": [
+                "queryId"
+            ],
+            "properties": {
+                "pagination": {
+                    "$ref": "#/definitions/domain.Pagination"
+                },
+                "queryId": {
+                    "type": "string"
+                },
+                "searchKeys": {
+                    "$ref": "#/definitions/domain.SearchKeys"
+                },
+                "sort": {
+                    "$ref": "#/definitions/domain.Sort"
+                }
+            }
+        },
+        "domain.SearchResponse": {
+            "type": "object",
+            "properties": {
+                "executionTimeMs": {
+                    "type": "integer"
+                },
+                "queryId": {
+                    "type": "string"
+                },
+                "results": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "$ref": "#/definitions/domain.ResultBlock"
+                    }
+                }
+            }
+        },
+        "domain.Sort": {
+            "type": "object",
+            "properties": {
+                "direction": {
+                    "type": "string",
+                    "enum": [
+                        "ASC",
+                        "DESC"
+                    ]
+                },
+                "field": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

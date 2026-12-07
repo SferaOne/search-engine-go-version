@@ -1,0 +1,138 @@
+basePath: /api/v1
+definitions:
+  domain.Pagination:
+    properties:
+      page:
+        minimum: 1
+        type: integer
+      size:
+        maximum: 100
+        minimum: 1
+        type: integer
+    type: object
+  domain.ResultBlock:
+    properties:
+      items:
+        items:
+          type: object
+        type: array
+      page:
+        type: integer
+      size:
+        type: integer
+      total:
+        type: integer
+    type: object
+  domain.SearchKeys:
+    properties:
+      clientProfileId:
+        type: string
+      dateFrom:
+        type: string
+      dateTo:
+        type: string
+      email:
+        type: string
+      firstName:
+        type: string
+      lastName:
+        type: string
+      passportNumber:
+        type: string
+      patronymic:
+        type: string
+      phone:
+        type: string
+      policyNumber:
+        type: string
+      productCode:
+        type: string
+      status:
+        type: string
+      vin:
+        type: string
+    type: object
+  domain.SearchRequest:
+    properties:
+      pagination:
+        $ref: '#/definitions/domain.Pagination'
+      queryId:
+        type: string
+      searchKeys:
+        $ref: '#/definitions/domain.SearchKeys'
+      sort:
+        $ref: '#/definitions/domain.Sort'
+    required:
+    - queryId
+    type: object
+  domain.SearchResponse:
+    properties:
+      executionTimeMs:
+        type: integer
+      queryId:
+        type: string
+      results:
+        additionalProperties:
+          $ref: '#/definitions/domain.ResultBlock'
+        type: object
+    type: object
+  domain.Sort:
+    properties:
+      direction:
+        enum:
+        - ASC
+        - DESC
+        type: string
+      field:
+        type: string
+    type: object
+host: localhost:8080
+info:
+  contact:
+    email: support@example.com
+    name: Support Team
+  description: API поискового движка для страховых полисов. Поддерживает поиск по
+    номеру полиса, VIN, ПД, профилю клиента и контактным данным.
+  license:
+    name: Apache 2.0
+    url: http://www.apache.org/licenses/LICENSE-2.0.html
+  termsOfService: http://swagger.io/terms/
+  title: Search Engine API
+  version: "1.0"
+paths:
+  /api/v1/search:
+    post:
+      consumes:
+      - application/json
+      description: Выполняет поиск по множеству стратегий (номер полиса, VIN, ПД,
+        профиль клиента, контактные данные)
+      parameters:
+      - description: Параметры поиска
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/domain.SearchRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/domain.SearchResponse'
+        "400":
+          description: invalid json
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: internal error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Поиск страховых полисов
+      tags:
+      - search
+swagger: "2.0"

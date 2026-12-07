@@ -1,0 +1,30 @@
+{
+  "_index": "document",
+  "_id": "85a969a8-8e24-46cf-92b6-04e8b1468599",
+  "_score": 4.179502,
+  "_source": {
+    "document_id": "85a969a8-8e24-46cf-92b6-04e8b1468599",
+    "customer_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+    "object_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+    "doc_type": "passport",
+    "series": "0974",
+    "number": "395339",
+    "full_number": "0974395339",
+    "issued_at": "2015-01-29",
+    "issuer": "ОТДЕЛ УФМС",
+    "created_at": "2026-07-28T10:27:50.091998+03:00",
+    "extra": {},
+    "data": {
+      "id": "85a969a8-8e24-46cf-92b6-04e8b1468599",
+      "object_id": "1da2eef2-1474-4352-973e-cddf9d7e9200",
+      "object_type": "PERSON",
+      "doc_type": "passport",
+      "series": "0974",
+      "number": "395339",
+      "issued_at": "2015-01-29",
+      "issuer": "ОТДЕЛ УФМС",
+      "extra": {},
+      "created_at": "2026-07-28T10:27:50.091998+03:00"
+    }
+  }
+}

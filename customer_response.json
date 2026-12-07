@@ -1,0 +1,48 @@
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1,
+      "relation": "eq"
+    },
+    "max_score": 4.1169224,
+    "hits": [
+      {
+        "_index": "customer",
+        "_id": "6b93599a-d476-4644-9354-5429b1d0f216",
+        "_score": 4.1169224,
+        "_source": {
+          "customer_id": "6b93599a-d476-4644-9354-5429b1d0f216",
+          "full_name": "Гришин Вениамин Адрианович",
+          "first_name": "Вениамин",
+          "documents": [
+            {
+              "id": "0a162023-5a02-4299-a7f5-7c2ac917c548",
+              "object_id": "6b93599a-d476-4644-9354-5429b1d0f216",
+              "object_type": "PERSON",
+              "doc_type": "passport",
+              "series": "0050",
+              "number": "455623",
+              "issued_at": "2019-01-02",
+              "issuer": "ОТДЕЛ УФМС",
+              "extra": {},
+              "created_at": "2026-07-28T10:27:50.091998+03:00"
+            }
+          ],
+          "middle_name": "Адрианович",
+          "last_name": "Гришин",
+          "birth_date": "1966-07-10",
+          "sex": "Male",
+          "person_type": "person"
+        }
+      }
+    ]
+  }
+}
